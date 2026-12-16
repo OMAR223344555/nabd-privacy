@@ -68,6 +68,14 @@
   your location and does not calculate prayer times. The days you mark as fasted are stored on your
   phone with everything else.</p>
 
+  <h2>Wearables and Health Connect</h2>
+  <p>Nabd can read your step count from Health Connect on this phone, so a watch or any other app that
+  already writes steps there can feed the app. The read is one way: Nabd asks for the step permission
+  only, reads the day's total on the device, and never writes anything back into Health Connect.</p>
+  <p>Nabd does not know which device you wear, does not ask, and does not send the reading anywhere. It
+  has no internet permission. You can withdraw the permission at any time in Health Connect's own
+  settings, and Nabd goes back to counting with the phone's own sensor.</p>
+
   <h2>Ads</h2>
   <p>Nabd shows no ads. The build you install has no ads switch in Settings, no internet permission and
   no advertising-ID permission, and the advertising code that ships in the source is never started, so
@@ -79,8 +87,9 @@
   <p>We do not collect your name, email address, phone number, contacts, messages, photos, files,
   precise location, or your health readings. Nabd has no internet permission, so it cannot send anything
   off the device even in principle. It asks for the activity-recognition permission, which Android uses
-  to count your steps on the device, and for notification permission so a reminder you turned on can
-  appear. Both are used on the phone only.</p>
+  to count your steps on the device, for notification permission so a reminder you turned on can appear,
+  and for Health Connect's read-steps permission when you connect a wearable. All of them are used on
+  the phone only.</p>
 
   <h2>Clear data</h2>
   <p>Settings has a Clear data action. It deletes every reading you logged, the profile answers, the
@@ -130,6 +139,13 @@
     <p>مواعيد السحور والإفطار في وضع رمضان هي اللي بتدخلها بنفسك. نبض مش بيطلب موقعك ومش بيحسب مواقيت
     الصلاة. والأيام اللي بتعلّمها كصيام بتتخزن على هاتفك مع باقي بياناتك.</p>
 
+    <h2>الأجهزة القابلة للارتداء وHealth Connect</h2>
+    <p>نبض يقدر يقرأ عدد خطواتك من Health Connect على الهاتف، فأي ساعة أو تطبيق بيكتب خطواتك هناك يقدر
+    يغذي التطبيق. القراءة في اتجاه واحد: نبض بيطلب إذن الخطوات بس، ويقرأ إجمالي اليوم على الجهاز، ومش
+    بيكتب أي حاجة في Health Connect.</p>
+    <p>ونبض مش عارف إنت بتلبس إيه ومش بيسأل، ومش بيبعت القراءة لأي مكان، لأن مفيش للتطبيق إذن إنترنت.
+    وتقدر تسحب الإذن في أي وقت من إعدادات Health Connect نفسها، ونبض يرجع يعدّ بحساس الهاتف.</p>
+
     <h2>الإعلانات</h2>
     <p>نبض لا يعرض أي إعلانات. الإصدار اللي بتثبته مفيش فيه مفتاح إعلانات في الإعدادات، ولا إذن إنترنت،
     ولا إذن معرّف إعلانات، وكود الإعلانات اللي موجود في المصدر مش بيتشغّل أصلًا، فمفيش أي حاجة تقدر تبعت
@@ -141,7 +157,8 @@
     <p>لا نجمع اسمك أو بريدك أو رقم هاتفك أو جهات اتصالك أو رسائلك أو صورك أو ملفاتك أو موقعك الدقيق أو
     قراءاتك الصحية. ومفيش للتطبيق إذن إنترنت، يعني ما يقدرش يبعت أي حاجة بره الجهاز حتى من حيث المبدأ.
     ويطلب نبض إذن التعرّف على النشاط، ويستخدمه أندرويد لعدّ خطواتك على الجهاز، ويطلب إذن الإشعارات عشان
-    يظهر تذكير أنت فتحته. والاتنين استخدامهم على الهاتف فقط.</p>
+    يظهر تذكير أنت فتحته، ويطلب إذن قراءة الخطوات من Health Connect لما توصل جهاز قابل للارتداء. وكلهم
+    استخدامهم على الهاتف فقط.</p>
 
     <h2>مسح البيانات</h2>
     <p>في الإعدادات زر «مسح البيانات». بيمسح كل قراءة سجلتها، وإجابات ملفك، والأهداف والمواعيد اللي
